@@ -51,6 +51,10 @@ A Kotlin Multiplatform (KMM) application for designing, configuring, and orderin
 
 ---
 
+[^1]: The feature is under development as part of upcoming update.
+
+--- 
+
 ## Project Structure
 
 ```
@@ -107,5 +111,3 @@ iOS: open the `/iosApp` directory in Xcode and run from there.
 ./gradlew :shared:iosSimulatorArm64Test
 ```
 
-# Footnotes
-[^1] The feature is under development as part of upcoming update.
